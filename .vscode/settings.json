@@ -1,0 +1,7 @@
+{
+  "markdownViewer.agentGlob": ".github/agents/**/*.agent.md",
+  "markdownViewer.agents.maxFiles": 200,
+  "markdownViewer.namespaceFilter": ["demo"],
+  "markdownViewer.sessionVisualizer.maxSessions": 50,
+  "markdownViewer.debug": false
+}
